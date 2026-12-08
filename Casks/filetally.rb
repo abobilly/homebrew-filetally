@@ -1,6 +1,6 @@
 cask "filetally" do
-  version "1.2.3,1112.8"
-  sha256 "e7b7961e5aa95a874e8c854eebabd303a6f6cc7f12b01ef8a6bb34b53eb0fa45"
+  version "1.2.4,1208.1"
+  sha256 "8cfbbd21b8008e514134dfa7a357deb8b12717f0d92b753ee5d89146fa93d6de"
 
   url "https://filetally.com/downloads/mac/#{version.csv.first}-#{version.csv.second}/FileTally-#{version.csv.first}-#{version.csv.second}-mac.zip"
   name "FileTally"
